@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Moul&display=swap');@font-face {
+    font-family: mytacteing;
+    src: url("./font/Tacteing.ttf");
+}
+@import url('https://fonts.googleapis.com/css2?family=Siemreap&display=swap');
+
+*{
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    line-height: 30px;
+    
+}
+.head{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  font-family: "Moul", serif;
+}
+.Siemreap {
+      font-family: "Siemreap", sans-serif;
+
+}
+nav img{
+    margin-top: 100px;
+    width: auto;
+    height: 60px;
+}
+nav{
+    color: darkblue;
+}
+body h1{
+    font: bold;
+    text-decoration: underline;
+    text-align: center;
+
+}
+.announce{
+    text-align: center;
+      font-family: "Moul", serif;
+
+}
+.main-article{
+    text-align: justify;
+}
+.Hello{
+    text-align: center;
+}
+.right{
+    text-align: right;
+}
+
+.main-article,.right{
+      font-family: "Siemreap", sans-serif;
+}
+
+body{
+    width: 490px;
+    margin: auto;
+}
+@font-face {
+    font-family: mytacteing;
+    src: url("./font/Tacteing.ttf");
+}
+.mytacteing{
+    font-family:mytacteing ;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
